@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Library &mdash; Management System</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPCEtLSBPdXRlciBjaXJjbGUgYmFja2dyb3VuZCAtLT4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjEwMCIgZmlsbD0iIzNiMDc2NCIvPgogIDwhLS0gSW5uZXIgZGVjb3JhdGl2ZSByaW5nIC0tPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4NTVmNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M0YjVmZCIgc3Ryb2tlLXdpZHRoPSIwLjUiIG9wYWNpdHk9IjAuMyIvPgoKICA8IS0tIEdsb3cgZWZmZWN0IC0tPgogIDxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyIgY3g9IjUwJSIgY3k9IjQwJSIgcj0iNjAlIj4KICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3YzNhZWQiIHN0b3Atb3BhY2l0eT0iMC42Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzYjA3NjQiIHN0b3Atb3BhY2l0eT0iMCIvPgogIDwvcmFkaWFsR3JhZGllbnQ+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI4OCIgZmlsbD0idXJsKCNnbG93KSIvPgoKICA8IS0tIE9wZW4gQm9vayBsZWZ0IHBhZ2UgLS0+CiAgPHBhdGggZD0iTTM1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDM1IDE0OCBaIiBmaWxsPSIjZWRlOWZlIiBvcGFjaXR5PSIwLjk3Ii8+CiAgPCEtLSBPcGVuIEJvb2sgcmlnaHQgcGFnZSAtLT4KICA8cGF0aCBkPSJNMTY1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDE2NSAxNDggWiIgZmlsbD0iI2RkZDZmZSIgb3BhY2l0eT0iMC45NyIvPgogIDwhLS0gQm9vayBzcGluZSAtLT4KICA8cmVjdCB4PSI5OCIgeT0iNjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjgyIiByeD0iMiIgZmlsbD0iIzdjM2FlZCIvPgogIDwhLS0gQm9vayBzaGFkb3cgYmFzZSAtLT4KICA8ZWxsaXBzZSBjeD0iMTAwIiBjeT0iMTUwIiByeD0iNDIiIHJ5PSI0IiBmaWxsPSIjMWUwNDQwIiBvcGFjaXR5PSIwLjM1Ii8+CgogIDwhLS0gTGluZXMgb24gbGVmdCBwYWdlIC0tPgogIDxsaW5lIHgxPSI1MCIgeTE9Ijk2IiB4Mj0iOTIiIHkyPSI5MiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEwNiIgeDI9IjkyIiB5Mj0iMTAyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTE2IiB4Mj0iOTIiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iNTAiIHkxPSIxMjYiIHgyPSI5MiIgeTI9IjEyMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzNiIgeDI9IjkyIiB5Mj0iMTMyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjI1Ii8+CiAgPCEtLSBMaW5lcyBvbiByaWdodCBwYWdlIC0tPgogIDxsaW5lIHgxPSIxNTAiIHkxPSI5NiIgeDI9IjEwOCIgeTI9IjkyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEwNiIgeDI9IjEwOCIgeTI9IjEwMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTYiIHgyPSIxMDgiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTI2IiB4Mj0iMTA4IiB5Mj0iMTIyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEzNiIgeDI9IjEwOCIgeTI9IjEzMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4yNSIvPgoKICA8IS0tIFN0YXIgLyBzcGFya2xlIGFib3ZlIGJvb2sgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsNDAgMTAzLjUsNTIgMTE2LDUyIDEwNiw1OS41IDEwOS41LDcyIDEwMCw2NSA5MC41LDcyIDk0LDU5LjUgODQsNTIgOTYuNSw1MiIgZmlsbD0iI2M0YjVmZCIgb3BhY2l0eT0iMC45NSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTAwLDQ0IDEwMi41LDUyIDExMCw1MiAxMDQsNTcgMTA2LjUsNjUgMTAwLDYxIDkzLjUsNjUgOTYsNTcgOTAsNTIgOTcuNSw1MiIgZmlsbD0iI2E4NTVmNyIvPgogIDwhLS0gQ2VudGVyIHN0YXIgc2hpbmUgLS0+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNTYiIHI9IjMiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KCiAgPCEtLSBEZWNvcmF0aXZlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iNDIiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIxNTgiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIzNCIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjE2NiIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgoKICA8IS0tIFNMIG1vbm9ncmFtIG9uIGJvb2sgLS0+CiAgPHRleHQgeD0iNjMiIHk9IjEyOCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjNWIyMWI2IiBvcGFjaXR5PSIwLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+CiAgPHRleHQgeD0iMTM3IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzViMjFiNiIgb3BhY2l0eT0iMC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MPC90ZXh0PgoKICA8IS0tIEJvdHRvbSBsYWJlbCAtLT4KICA8dGV4dCB4PSIxMDAiIHk9IjE3NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjYzRiNWZkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC45Ij5TTUFSVCBMSUJSQVJZPC90ZXh0Pgo8L3N2Zz4K">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#5b21b6;
+  --primary-light:#7c3aed;
+  --primary-dark:#3b0764;
+  --accent:#a855f7;
+  --accent-light:#c4b5fd;
+  --bg:#faf5ff;
+  --bg-card:#ffffff;
+  --text:#1a0533;
+  --text-muted:#6b7280;
+  --border:#e9d5ff;
+  --success:#15803d;--success-bg:#dcfce7;
+  --danger:#b91c1c;--danger-bg:#fee2e2;
+  --warning:#92400e;--warning-bg:#fef3c7;
+  --radius:12px;
+  --shadow:0 2px 16px rgba(91,33,182,0.08);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;}
+
+/* LOADING */
+#loadingScreen{position:fixed;inset:0;background:linear-gradient(135deg,#1e0440 0%,#3b0764 50%,#5b21b6 100%);display:flex;align-items:center;justify-content:center;z-index:999;flex-direction:column;gap:0.75rem;}
+.spinner{width:38px;height:38px;border:3px solid rgba(196,181,253,0.25);border-top-color:#c4b5fd;border-radius:50%;animation:spin 0.8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+#loadingScreen .load-title{font-family:'Playfair Display',serif;font-size:2rem;color:#c4b5fd;letter-spacing:1px;}
+#loadingScreen .load-sub{font-size:0.78rem;color:rgba(196,181,253,0.6);letter-spacing:3px;text-transform:uppercase;}
+#loadingScreen p{color:rgba(196,181,253,0.6);font-size:0.85rem;margin-top:0.5rem;}
+
+/* AUTH */
+#authScreen{min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#1e0440 0%,#3b0764 55%,#5b21b6 100%);padding:1rem;position:relative;overflow:hidden;}
+#authScreen::before{content:'';position:absolute;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(168,85,247,0.15) 0%,transparent 70%);top:-100px;right:-100px;}
+#authScreen::after{content:'';position:absolute;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(168,85,247,0.1) 0%,transparent 70%);bottom:-80px;left:-80px;}
+.auth-card{background:#fff;border-radius:20px;padding:2.5rem 2rem;width:100%;max-width:420px;
+  box-shadow:0 25px 60px rgba(59,7,100,0.4);position:relative;z-index:1;}
+.auth-logo-wrap{text-align:center;margin-bottom:1rem;}
+.auth-logo-wrap img{width:80px;height:80px;border-radius:50%;box-shadow:0 6px 24px rgba(91,33,182,0.3);}
+.auth-name{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--primary-dark);text-align:center;font-weight:700;margin-bottom:0.2rem;}
+.auth-sub{text-align:center;color:var(--text-muted);font-size:0.82rem;margin-bottom:0.5rem;}
+.auth-divider{text-align:center;font-size:0.72rem;color:var(--accent);letter-spacing:2px;margin-bottom:1.5rem;}
+.auth-tabs{display:flex;margin-bottom:1.5rem;border:1.5px solid var(--border);border-radius:10px;overflow:hidden;}
+.auth-tab-btn{flex:1;padding:9px;text-align:center;cursor:pointer;font-size:0.85rem;font-weight:500;background:#faf5ff;border:none;font-family:'DM Sans',sans-serif;transition:all 0.2s;color:var(--text-muted);}
+.auth-tab-btn.active{background:var(--primary);color:white;}
+.auth-form{display:none;}
+.auth-form.active{display:block;}
+.auth-error{background:var(--danger-bg);color:var(--danger);font-size:0.82rem;padding:8px 12px;border-radius:8px;margin-bottom:12px;display:none;}
+
+/* FORMS */
+.form-group{margin-bottom:14px;}
+.form-group label{display:block;font-size:0.8rem;font-weight:600;color:var(--primary-dark);margin-bottom:5px;letter-spacing:0.2px;}
+.form-group input,.form-group select,.form-group textarea{
+  width:100%;font-family:'DM Sans',sans-serif;font-size:0.9rem;padding:9px 12px;
+  border:1.5px solid var(--border);border-radius:9px;background:#faf5ff;color:var(--text);outline:none;transition:all 0.2s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(168,85,247,0.12);background:#fff;}
+.form-group textarea{resize:vertical;min-height:70px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+input[type=text],input[type=date],input[type=number],input[type=email],input[type=password],select,textarea{
+  font-family:'DM Sans',sans-serif;font-size:0.9rem;padding:8px 12px;border:1.5px solid var(--border);border-radius:9px;background:#faf5ff;color:var(--text);outline:none;}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(168,85,247,0.12);}
+
+/* NAV */
+nav{background:linear-gradient(90deg,#3b0764 0%,#5b21b6 100%);color:white;padding:0 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;height:62px;
+  position:sticky;top:0;z-index:100;box-shadow:0 2px 16px rgba(59,7,100,0.35);}
+.nav-brand{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+.nav-brand img{width:36px;height:36px;border-radius:50%;border:2px solid rgba(196,181,253,0.4);}
+.nav-brand-text{font-family:'Playfair Display',serif;font-size:1.25rem;color:#c4b5fd;letter-spacing:0.5px;}
+.nav-brand-text span{color:white;font-weight:300;font-family:'DM Sans',sans-serif;font-size:0.82rem;margin-left:5px;opacity:0.65;}
+.nav-tabs{display:flex;gap:3px;}
+.nav-tab{background:none;border:none;color:rgba(255,255,255,0.6);font-family:'DM Sans',sans-serif;
+  font-size:0.82rem;font-weight:500;padding:6px 13px;border-radius:7px;cursor:pointer;transition:all 0.2s;white-space:nowrap;}
+.nav-tab:hover{color:white;background:rgba(255,255,255,0.12);}
+.nav-tab.active{color:white;background:rgba(168,85,247,0.5);border:1px solid rgba(196,181,253,0.3);}
+.nav-right{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+.nav-user{font-size:0.8rem;color:rgba(255,255,255,0.75);display:flex;align-items:center;gap:7px;}
+.nav-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#a855f7,#7c3aed);
+  display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;color:white;flex-shrink:0;border:2px solid rgba(196,181,253,0.3);}
+.btn-logout{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:white;
+  font-family:'DM Sans',sans-serif;font-size:0.78rem;padding:5px 12px;border-radius:7px;cursor:pointer;transition:all 0.2s;}
+.btn-logout:hover{background:rgba(255,255,255,0.22);}
+.hamburger{display:none;background:none;border:none;color:white;font-size:1.4rem;cursor:pointer;padding:4px;}
+.mobile-menu{display:none;position:fixed;top:62px;left:0;right:0;background:#3b0764;z-index:99;
+  padding:1rem;flex-direction:column;gap:4px;box-shadow:0 6px 20px rgba(59,7,100,0.4);}
+.mobile-menu.open{display:flex;}
+.mobile-menu .nav-tab{text-align:left;font-size:0.92rem;padding:10px 14px;}
+
+/* MAIN */
+#mainApp{display:none;}
+.page{display:none;padding:1.5rem;max-width:1120px;margin:0 auto;}
+.page.active{display:block;}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:1.75rem;}
+.stat-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.1rem 1.25rem;
+  box-shadow:var(--shadow);transition:transform 0.2s;}
+.stat-card:hover{transform:translateY(-2px);}
+.stat-val{font-size:2rem;font-weight:700;color:var(--primary);font-family:'Playfair Display',serif;line-height:1;}
+.stat-lbl{font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.8px;margin-top:4px;}
+.stat-icon{font-size:1.5rem;margin-bottom:8px;}
+
+/* QUICK ACTIONS */
+.quick-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-bottom:1.75rem;}
+.quick-btn{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.25rem;
+  text-align:center;cursor:pointer;transition:all 0.2s;font-family:'DM Sans',sans-serif;box-shadow:var(--shadow);}
+.quick-btn:hover{border-color:var(--primary);background:var(--primary);color:white;transform:translateY(-2px);box-shadow:0 6px 20px rgba(91,33,182,0.25);}
+.quick-icon{font-size:1.7rem;margin-bottom:8px;display:block;}
+.quick-label{font-size:0.82rem;font-weight:600;}
+
+/* SECTION */
+.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem;flex-wrap:wrap;gap:8px;}
+.section-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--primary-dark);}
+.toolbar{display:flex;gap:10px;margin-bottom:1.2rem;flex-wrap:wrap;align-items:center;}
+.search-input{flex:1;min-width:180px;}
+
+/* BUTTONS */
+.btn{font-family:'DM Sans',sans-serif;font-size:0.85rem;font-weight:600;padding:8px 18px;border-radius:9px;border:none;cursor:pointer;transition:all 0.2s;white-space:nowrap;}
+.btn-primary{background:var(--primary);color:white;}
+.btn-primary:hover{background:var(--primary-light);box-shadow:0 4px 14px rgba(91,33,182,0.3);}
+.btn-outline{background:transparent;color:var(--primary);border:1.5px solid var(--primary);}
+.btn-outline:hover{background:var(--primary);color:white;}
+.btn-danger{background:var(--danger-bg);color:var(--danger);border:1.5px solid #fca5a5;}
+.btn-danger:hover{background:var(--danger);color:white;}
+.btn-success{background:var(--success-bg);color:var(--success);border:1.5px solid #86efac;}
+.btn-success:hover{background:var(--success);color:white;}
+.btn-sm{padding:5px 11px;font-size:0.78rem;}
+.btn-full{width:100%;padding:11px;font-size:0.95rem;}
+
+/* TABLE */
+.table-wrap{overflow-x:auto;border-radius:14px;border:1.5px solid var(--border);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;font-size:0.87rem;min-width:560px;}
+thead{background:linear-gradient(90deg,#3b0764,#5b21b6);color:white;}
+thead th{padding:12px 15px;font-weight:600;text-align:left;font-size:0.78rem;letter-spacing:0.3px;white-space:nowrap;}
+tbody tr{border-bottom:1px solid #f3e8ff;transition:background 0.15s;}
+tbody tr:last-child{border-bottom:none;}
+tbody tr:hover{background:#faf5ff;}
+tbody td{padding:10px 15px;vertical-align:middle;}
+.overdue-row td{background:#fff7f7!important;}
+
+/* BADGES */
+.badge{display:inline-block;font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:0.2px;}
+.badge-success{background:var(--success-bg);color:var(--success);}
+.badge-danger{background:var(--danger-bg);color:var(--danger);}
+.badge-warning{background:var(--warning-bg);color:var(--warning);}
+.badge-info{background:#ede9fe;color:#5b21b6;}
+.badge-admin{background:#f3e8ff;color:#6b21a8;}
+.badge-librarian{background:#ede9fe;color:#5b21b6;}
+.badge-staff{background:var(--warning-bg);color:var(--warning);}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(59,7,100,0.45);z-index:200;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(2px);}
+.modal-overlay.open{display:flex;}
+.modal{background:#fff;border-radius:18px;padding:1.85rem;width:100%;max-width:490px;max-height:90vh;overflow-y:auto;
+  box-shadow:0 20px 60px rgba(59,7,100,0.3);animation:slideUp 0.25s ease;}
+@keyframes slideUp{from{transform:translateY(22px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.modal h2{font-family:'Playfair Display',serif;color:var(--primary-dark);margin-bottom:1.3rem;font-size:1.25rem;}
+.modal-actions{display:flex;gap:10px;margin-top:1.3rem;justify-content:flex-end;}
+
+/* ACTIVITY */
+.activity-list{display:flex;flex-direction:column;gap:8px;}
+.activity-item{background:#fff;border:1.5px solid var(--border);border-radius:10px;padding:10px 15px;display:flex;align-items:center;gap:12px;font-size:0.85rem;box-shadow:0 1px 4px rgba(91,33,182,0.05);}
+.activity-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0;}
+
+/* USER CARDS */
+.user-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;box-shadow:var(--shadow);}
+.u-avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#a855f7,#5b21b6);
+  display:flex;align-items:center;justify-content:center;font-size:0.85rem;font-weight:700;color:white;flex-shrink:0;}
+
+/* SETUP BANNER */
+.setup-banner{background:#fdf4ff;border:1.5px solid #d8b4fe;border-radius:12px;padding:1rem 1.25rem;
+  margin-bottom:1.5rem;font-size:0.85rem;color:#6b21a8;line-height:1.75;}
+.setup-banner strong{display:block;margin-bottom:6px;font-size:0.92rem;color:#4c1d95;}
+.setup-banner ol{padding-left:1.4rem;}
+.setup-banner code{background:rgba(107,33,168,0.1);padding:1px 7px;border-radius:5px;font-size:0.82rem;font-family:monospace;color:#6b21a8;}
+
+/* TOAST */
+.toast{position:fixed;bottom:1.5rem;right:1.5rem;background:var(--primary);color:white;padding:12px 20px;
+  border-radius:12px;font-size:0.88rem;z-index:300;transform:translateY(80px);opacity:0;
+  transition:all 0.3s;box-shadow:0 6px 20px rgba(91,33,182,0.35);max-width:300px;}
+.toast.show{transform:translateY(0);opacity:1;}
+.toast.success{background:var(--success);}
+.toast.error{background:var(--danger);}
+
+/* EMPTY */
+.empty-state{text-align:center;padding:3rem 1rem;color:var(--text-muted);}
+.empty-icon{font-size:3rem;margin-bottom:0.75rem;}
+
+/* RETURN CARD */
+.return-card{border:1.5px solid var(--border);border-radius:10px;padding:13px;margin-top:10px;background:#fff;}
+
+/* PAGE HEADER HERO */
+.page-hero{background:linear-gradient(135deg,#3b0764 0%,#5b21b6 100%);border-radius:16px;padding:1.5rem 1.75rem;margin-bottom:1.5rem;color:white;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
+.page-hero h1{font-family:'Playfair Display',serif;font-size:1.5rem;color:#c4b5fd;}
+.page-hero p{font-size:0.85rem;color:rgba(196,181,253,0.75);margin-top:3px;}
+
+@media(max-width:650px){
+  .nav-tabs{display:none;}
+  .hamburger{display:block;}
+  .nav-user span{display:none;}
+  .page{padding:1rem;}
+  .form-row{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .modal{padding:1.25rem;}
+  .section-header{flex-direction:column;align-items:flex-start;}
+  .auth-card{padding:1.75rem 1.25rem;}
+  table{min-width:500px;}
+  .page-hero{padding:1.1rem 1.25rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADING -->
+<div id="loadingScreen">
+  <img id="loadLogo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPCEtLSBPdXRlciBjaXJjbGUgYmFja2dyb3VuZCAtLT4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjEwMCIgZmlsbD0iIzNiMDc2NCIvPgogIDwhLS0gSW5uZXIgZGVjb3JhdGl2ZSByaW5nIC0tPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4NTVmNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M0YjVmZCIgc3Ryb2tlLXdpZHRoPSIwLjUiIG9wYWNpdHk9IjAuMyIvPgoKICA8IS0tIEdsb3cgZWZmZWN0IC0tPgogIDxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyIgY3g9IjUwJSIgY3k9IjQwJSIgcj0iNjAlIj4KICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3YzNhZWQiIHN0b3Atb3BhY2l0eT0iMC42Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzYjA3NjQiIHN0b3Atb3BhY2l0eT0iMCIvPgogIDwvcmFkaWFsR3JhZGllbnQ+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI4OCIgZmlsbD0idXJsKCNnbG93KSIvPgoKICA8IS0tIE9wZW4gQm9vayBsZWZ0IHBhZ2UgLS0+CiAgPHBhdGggZD0iTTM1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDM1IDE0OCBaIiBmaWxsPSIjZWRlOWZlIiBvcGFjaXR5PSIwLjk3Ii8+CiAgPCEtLSBPcGVuIEJvb2sgcmlnaHQgcGFnZSAtLT4KICA8cGF0aCBkPSJNMTY1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDE2NSAxNDggWiIgZmlsbD0iI2RkZDZmZSIgb3BhY2l0eT0iMC45NyIvPgogIDwhLS0gQm9vayBzcGluZSAtLT4KICA8cmVjdCB4PSI5OCIgeT0iNjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjgyIiByeD0iMiIgZmlsbD0iIzdjM2FlZCIvPgogIDwhLS0gQm9vayBzaGFkb3cgYmFzZSAtLT4KICA8ZWxsaXBzZSBjeD0iMTAwIiBjeT0iMTUwIiByeD0iNDIiIHJ5PSI0IiBmaWxsPSIjMWUwNDQwIiBvcGFjaXR5PSIwLjM1Ii8+CgogIDwhLS0gTGluZXMgb24gbGVmdCBwYWdlIC0tPgogIDxsaW5lIHgxPSI1MCIgeTE9Ijk2IiB4Mj0iOTIiIHkyPSI5MiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEwNiIgeDI9IjkyIiB5Mj0iMTAyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTE2IiB4Mj0iOTIiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iNTAiIHkxPSIxMjYiIHgyPSI5MiIgeTI9IjEyMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzNiIgeDI9IjkyIiB5Mj0iMTMyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjI1Ii8+CiAgPCEtLSBMaW5lcyBvbiByaWdodCBwYWdlIC0tPgogIDxsaW5lIHgxPSIxNTAiIHkxPSI5NiIgeDI9IjEwOCIgeTI9IjkyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEwNiIgeDI9IjEwOCIgeTI9IjEwMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTYiIHgyPSIxMDgiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTI2IiB4Mj0iMTA4IiB5Mj0iMTIyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEzNiIgeDI9IjEwOCIgeTI9IjEzMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4yNSIvPgoKICA8IS0tIFN0YXIgLyBzcGFya2xlIGFib3ZlIGJvb2sgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsNDAgMTAzLjUsNTIgMTE2LDUyIDEwNiw1OS41IDEwOS41LDcyIDEwMCw2NSA5MC41LDcyIDk0LDU5LjUgODQsNTIgOTYuNSw1MiIgZmlsbD0iI2M0YjVmZCIgb3BhY2l0eT0iMC45NSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTAwLDQ0IDEwMi41LDUyIDExMCw1MiAxMDQsNTcgMTA2LjUsNjUgMTAwLDYxIDkzLjUsNjUgOTYsNTcgOTAsNTIgOTcuNSw1MiIgZmlsbD0iI2E4NTVmNyIvPgogIDwhLS0gQ2VudGVyIHN0YXIgc2hpbmUgLS0+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNTYiIHI9IjMiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KCiAgPCEtLSBEZWNvcmF0aXZlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iNDIiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIxNTgiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIzNCIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjE2NiIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgoKICA8IS0tIFNMIG1vbm9ncmFtIG9uIGJvb2sgLS0+CiAgPHRleHQgeD0iNjMiIHk9IjEyOCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjNWIyMWI2IiBvcGFjaXR5PSIwLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+CiAgPHRleHQgeD0iMTM3IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzViMjFiNiIgb3BhY2l0eT0iMC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MPC90ZXh0PgoKICA8IS0tIEJvdHRvbSBsYWJlbCAtLT4KICA8dGV4dCB4PSIxMDAiIHk9IjE3NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjYzRiNWZkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC45Ij5TTUFSVCBMSUJSQVJZPC90ZXh0Pgo8L3N2Zz4K" alt="Smart Library" style="width:90px;height:90px;border-radius:50%;box-shadow:0 0 40px rgba(168,85,247,0.5);margin-bottom:0.5rem;">
+  <div class="load-title">Smart Library</div>
+  <div class="load-sub">Management System</div>
+  <div class="spinner"></div>
+  <p>Connecting to database...</p>
+</div>
+
+<!-- AUTH SCREEN -->
+<div id="authScreen" style="display:none;">
+  <div class="auth-card">
+    <div class="auth-logo-wrap">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPCEtLSBPdXRlciBjaXJjbGUgYmFja2dyb3VuZCAtLT4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjEwMCIgZmlsbD0iIzNiMDc2NCIvPgogIDwhLS0gSW5uZXIgZGVjb3JhdGl2ZSByaW5nIC0tPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4NTVmNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M0YjVmZCIgc3Ryb2tlLXdpZHRoPSIwLjUiIG9wYWNpdHk9IjAuMyIvPgoKICA8IS0tIEdsb3cgZWZmZWN0IC0tPgogIDxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyIgY3g9IjUwJSIgY3k9IjQwJSIgcj0iNjAlIj4KICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3YzNhZWQiIHN0b3Atb3BhY2l0eT0iMC42Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzYjA3NjQiIHN0b3Atb3BhY2l0eT0iMCIvPgogIDwvcmFkaWFsR3JhZGllbnQ+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI4OCIgZmlsbD0idXJsKCNnbG93KSIvPgoKICA8IS0tIE9wZW4gQm9vayBsZWZ0IHBhZ2UgLS0+CiAgPHBhdGggZD0iTTM1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDM1IDE0OCBaIiBmaWxsPSIjZWRlOWZlIiBvcGFjaXR5PSIwLjk3Ii8+CiAgPCEtLSBPcGVuIEJvb2sgcmlnaHQgcGFnZSAtLT4KICA8cGF0aCBkPSJNMTY1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDE2NSAxNDggWiIgZmlsbD0iI2RkZDZmZSIgb3BhY2l0eT0iMC45NyIvPgogIDwhLS0gQm9vayBzcGluZSAtLT4KICA8cmVjdCB4PSI5OCIgeT0iNjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjgyIiByeD0iMiIgZmlsbD0iIzdjM2FlZCIvPgogIDwhLS0gQm9vayBzaGFkb3cgYmFzZSAtLT4KICA8ZWxsaXBzZSBjeD0iMTAwIiBjeT0iMTUwIiByeD0iNDIiIHJ5PSI0IiBmaWxsPSIjMWUwNDQwIiBvcGFjaXR5PSIwLjM1Ii8+CgogIDwhLS0gTGluZXMgb24gbGVmdCBwYWdlIC0tPgogIDxsaW5lIHgxPSI1MCIgeTE9Ijk2IiB4Mj0iOTIiIHkyPSI5MiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEwNiIgeDI9IjkyIiB5Mj0iMTAyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTE2IiB4Mj0iOTIiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iNTAiIHkxPSIxMjYiIHgyPSI5MiIgeTI9IjEyMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzNiIgeDI9IjkyIiB5Mj0iMTMyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjI1Ii8+CiAgPCEtLSBMaW5lcyBvbiByaWdodCBwYWdlIC0tPgogIDxsaW5lIHgxPSIxNTAiIHkxPSI5NiIgeDI9IjEwOCIgeTI9IjkyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEwNiIgeDI9IjEwOCIgeTI9IjEwMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTYiIHgyPSIxMDgiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTI2IiB4Mj0iMTA4IiB5Mj0iMTIyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEzNiIgeDI9IjEwOCIgeTI9IjEzMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4yNSIvPgoKICA8IS0tIFN0YXIgLyBzcGFya2xlIGFib3ZlIGJvb2sgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsNDAgMTAzLjUsNTIgMTE2LDUyIDEwNiw1OS41IDEwOS41LDcyIDEwMCw2NSA5MC41LDcyIDk0LDU5LjUgODQsNTIgOTYuNSw1MiIgZmlsbD0iI2M0YjVmZCIgb3BhY2l0eT0iMC45NSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTAwLDQ0IDEwMi41LDUyIDExMCw1MiAxMDQsNTcgMTA2LjUsNjUgMTAwLDYxIDkzLjUsNjUgOTYsNTcgOTAsNTIgOTcuNSw1MiIgZmlsbD0iI2E4NTVmNyIvPgogIDwhLS0gQ2VudGVyIHN0YXIgc2hpbmUgLS0+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNTYiIHI9IjMiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KCiAgPCEtLSBEZWNvcmF0aXZlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iNDIiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIxNTgiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIzNCIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjE2NiIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgoKICA8IS0tIFNMIG1vbm9ncmFtIG9uIGJvb2sgLS0+CiAgPHRleHQgeD0iNjMiIHk9IjEyOCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjNWIyMWI2IiBvcGFjaXR5PSIwLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+CiAgPHRleHQgeD0iMTM3IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzViMjFiNiIgb3BhY2l0eT0iMC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MPC90ZXh0PgoKICA8IS0tIEJvdHRvbSBsYWJlbCAtLT4KICA8dGV4dCB4PSIxMDAiIHk9IjE3NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjYzRiNWZkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC45Ij5TTUFSVCBMSUJSQVJZPC90ZXh0Pgo8L3N2Zz4K" alt="Smart Library Logo">
+    </div>
+    <div class="auth-name">Smart Library</div>
+    <div class="auth-sub">Library Management System</div>
+    <div class="auth-divider">&#10022; Welcome &mdash; Please Sign In &#10022;</div>
+    <div class="auth-tabs">
+      <button class="auth-tab-btn active" id="tabLoginBtn" onclick="switchAuthTab('login')">Sign In</button>
+      <button class="auth-tab-btn" id="tabRegBtn" onclick="switchAuthTab('register')">Register Staff</button>
+    </div>
+    <!-- LOGIN -->
+    <div class="auth-form active" id="loginForm">
+      <div id="loginError" class="auth-error"></div>
+      <div class="form-group"><label>Email Address</label><input type="email" id="loginEmail" placeholder="your@email.com" onkeydown="if(event.key==='Enter')doLogin()"></div>
+      <div class="form-group"><label>Password</label><input type="password" id="loginPassword" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" onkeydown="if(event.key==='Enter')doLogin()"></div>
+      <button class="btn btn-primary btn-full" onclick="doLogin()">Sign In</button>
+      <p style="text-align:center;margin-top:1rem;font-size:0.78rem;color:var(--text-muted);">Need an account? Ask your Admin for the Secret Key to register.</p>
+    </div>
+    <!-- REGISTER -->
+    <div class="auth-form" id="registerForm">
+      <div id="registerError" class="auth-error"></div>
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" id="regFirst" placeholder="First"></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" id="regLast" placeholder="Last"></div>
+      </div>
+      <div class="form-group"><label>Email *</label><input type="email" id="regEmail" placeholder="your@email.com"></div>
+      <div class="form-group"><label>Password (min 6 chars) *</label><input type="password" id="regPassword" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"></div>
+      <div class="form-group"><label>Role</label>
+        <select id="regRole"><option value="librarian">Librarian</option><option value="staff">Staff</option><option value="admin">Admin</option></select>
+      </div>
+      <div class="form-group"><label>Admin Secret Key *</label><input type="password" id="regSecret" placeholder="Get this from your Admin"></div>
+      <button class="btn btn-primary btn-full" onclick="doRegister()">Create Account</button>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="mainApp">
+  <nav>
+    <div class="nav-brand">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPCEtLSBPdXRlciBjaXJjbGUgYmFja2dyb3VuZCAtLT4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjEwMCIgZmlsbD0iIzNiMDc2NCIvPgogIDwhLS0gSW5uZXIgZGVjb3JhdGl2ZSByaW5nIC0tPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4NTVmNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M0YjVmZCIgc3Ryb2tlLXdpZHRoPSIwLjUiIG9wYWNpdHk9IjAuMyIvPgoKICA8IS0tIEdsb3cgZWZmZWN0IC0tPgogIDxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyIgY3g9IjUwJSIgY3k9IjQwJSIgcj0iNjAlIj4KICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3YzNhZWQiIHN0b3Atb3BhY2l0eT0iMC42Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzYjA3NjQiIHN0b3Atb3BhY2l0eT0iMCIvPgogIDwvcmFkaWFsR3JhZGllbnQ+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI4OCIgZmlsbD0idXJsKCNnbG93KSIvPgoKICA8IS0tIE9wZW4gQm9vayBsZWZ0IHBhZ2UgLS0+CiAgPHBhdGggZD0iTTM1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDM1IDE0OCBaIiBmaWxsPSIjZWRlOWZlIiBvcGFjaXR5PSIwLjk3Ii8+CiAgPCEtLSBPcGVuIEJvb2sgcmlnaHQgcGFnZSAtLT4KICA8cGF0aCBkPSJNMTY1IDgwIFExMDAgNjggMTAwIDgwIEwxMDAgMTQ4IFExMDAgMTM2IDE2NSAxNDggWiIgZmlsbD0iI2RkZDZmZSIgb3BhY2l0eT0iMC45NyIvPgogIDwhLS0gQm9vayBzcGluZSAtLT4KICA8cmVjdCB4PSI5OCIgeT0iNjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjgyIiByeD0iMiIgZmlsbD0iIzdjM2FlZCIvPgogIDwhLS0gQm9vayBzaGFkb3cgYmFzZSAtLT4KICA8ZWxsaXBzZSBjeD0iMTAwIiBjeT0iMTUwIiByeD0iNDIiIHJ5PSI0IiBmaWxsPSIjMWUwNDQwIiBvcGFjaXR5PSIwLjM1Ii8+CgogIDwhLS0gTGluZXMgb24gbGVmdCBwYWdlIC0tPgogIDxsaW5lIHgxPSI1MCIgeTE9Ijk2IiB4Mj0iOTIiIHkyPSI5MiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEwNiIgeDI9IjkyIiB5Mj0iMTAyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTE2IiB4Mj0iOTIiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iNTAiIHkxPSIxMjYiIHgyPSI5MiIgeTI9IjEyMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzNiIgeDI9IjkyIiB5Mj0iMTMyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjI1Ii8+CiAgPCEtLSBMaW5lcyBvbiByaWdodCBwYWdlIC0tPgogIDxsaW5lIHgxPSIxNTAiIHkxPSI5NiIgeDI9IjEwOCIgeTI9IjkyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEwNiIgeDI9IjEwOCIgeTI9IjEwMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4zNSIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTYiIHgyPSIxMDgiIHkyPSIxMTIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjMiIG9wYWNpdHk9IjAuMzUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTI2IiB4Mj0iMTA4IiB5Mj0iMTIyIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMS4zIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEzNiIgeDI9IjEwOCIgeTI9IjEzMiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuMyIgb3BhY2l0eT0iMC4yNSIvPgoKICA8IS0tIFN0YXIgLyBzcGFya2xlIGFib3ZlIGJvb2sgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsNDAgMTAzLjUsNTIgMTE2LDUyIDEwNiw1OS41IDEwOS41LDcyIDEwMCw2NSA5MC41LDcyIDk0LDU5LjUgODQsNTIgOTYuNSw1MiIgZmlsbD0iI2M0YjVmZCIgb3BhY2l0eT0iMC45NSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTAwLDQ0IDEwMi41LDUyIDExMCw1MiAxMDQsNTcgMTA2LjUsNjUgMTAwLDYxIDkzLjUsNjUgOTYsNTcgOTAsNTIgOTcuNSw1MiIgZmlsbD0iI2E4NTVmNyIvPgogIDwhLS0gQ2VudGVyIHN0YXIgc2hpbmUgLS0+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNTYiIHI9IjMiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KCiAgPCEtLSBEZWNvcmF0aXZlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iNDIiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIxNTgiIGN5PSI3MiIgcj0iMi41IiBmaWxsPSIjYTg1NWY3IiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIzNCIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgogIDxjaXJjbGUgY3g9IjE2NiIgY3k9Ijg1IiByPSIxLjUiIGZpbGw9IiNjNGI1ZmQiIG9wYWNpdHk9IjAuNSIvPgoKICA8IS0tIFNMIG1vbm9ncmFtIG9uIGJvb2sgLS0+CiAgPHRleHQgeD0iNjMiIHk9IjEyOCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjNWIyMWI2IiBvcGFjaXR5PSIwLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+CiAgPHRleHQgeD0iMTM3IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzViMjFiNiIgb3BhY2l0eT0iMC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MPC90ZXh0PgoKICA8IS0tIEJvdHRvbSBsYWJlbCAtLT4KICA8dGV4dCB4PSIxMDAiIHk9IjE3NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjYzRiNWZkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC45Ij5TTUFSVCBMSUJSQVJZPC90ZXh0Pgo8L3N2Zz4K" alt="Logo">
+      <div class="nav-brand-text">Smart Library <span>Management System</span></div>
+    </div>
+    <div class="nav-tabs" id="navTabs">
+      <button class="nav-tab active" onclick="showPage('dashboard',this)">Dashboard</button>
+      <button class="nav-tab" onclick="showPage('books',this)">Books</button>
+      <button class="nav-tab" onclick="showPage('members',this)">Members</button>
+      <button class="nav-tab" onclick="showPage('issues',this)">Issues</button>
+      <button class="nav-tab" onclick="showPage('returns',this)">Returns</button>
+      <button class="nav-tab" id="usersTabBtn" onclick="showPage('users',this)" style="display:none;">Users</button>
+    </div>
+    <div class="nav-right">
+      <div class="nav-user">
+        <div class="nav-avatar" id="navAvatar">?</div>
+        <span id="navUserName">...</span>
+      </div>
+      <button class="btn-logout" onclick="doLogout()">Logout</button>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="nav-tab" onclick="showPage('dashboard',this);toggleMenu()">Dashboard</button>
+    <button class="nav-tab" onclick="showPage('books',this);toggleMenu()">Books</button>
+    <button class="nav-tab" onclick="showPage('members',this);toggleMenu()">Members</button>
+    <button class="nav-tab" onclick="showPage('issues',this);toggleMenu()">Issues</button>
+    <button class="nav-tab" onclick="showPage('returns',this);toggleMenu()">Returns</button>
+    <button class="nav-tab" id="usersTabMobile" onclick="showPage('users',this);toggleMenu()" style="display:none;">Users</button>
+    <button class="nav-tab" onclick="doLogout()" style="color:#f9a8d4;">Logout</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="page active" id="page-dashboard">
+    <div id="setupBanner" class="setup-banner" style="display:none;">
+      <strong>&#9888;&#65039; Demo Mode &mdash; Data saved only in this browser. Connect Firebase to sync across all devices.</strong>
+      <ol>
+        <li>Go to <code>console.firebase.google.com</code> &rarr; Create project: <strong>smart-library</strong></li>
+        <li>Enable <strong>Firestore Database</strong> (test mode) + <strong>Authentication &rarr; Email/Password</strong></li>
+        <li>Project Settings &rarr; Your Apps &rarr; Web &rarr; Copy <code>firebaseConfig</code></li>
+        <li>Open <code>index.html</code> in Notepad &rarr; Find <code>FIREBASE_CONFIG</code> &rarr; Paste values &rarr; Save &rarr; Re-upload to GitHub</li>
+      </ol>
+    </div>
+    <div class="page-hero">
+      <div>
+        <h1>&#128218; Smart Library Dashboard</h1>
+        <p>Welcome back! Here is your library overview for today.</p>
+      </div>
+      <div id="dashDate" style="font-size:0.82rem;color:rgba(196,181,253,0.7);text-align:right;"></div>
+    </div>
+    <div class="stats-grid" id="statsGrid"></div>
+    <div class="quick-actions">
+      <div class="quick-btn" onclick="showPage('books',document.querySelectorAll('#navTabs .nav-tab')[1]);openBookModal()">
+        <span class="quick-icon">&#128218;</span><div class="quick-label">Add Book</div>
+      </div>
+      <div class="quick-btn" onclick="showPage('members',document.querySelectorAll('#navTabs .nav-tab')[2]);openMemberModal()">
+        <span class="quick-icon">&#128100;</span><div class="quick-label">Add Member</div>
+      </div>
+      <div class="quick-btn" onclick="showPage('issues',document.querySelectorAll('#navTabs .nav-tab')[3]);openIssueModal()">
+        <span class="quick-icon">&#128228;</span><div class="quick-label">Issue Book</div>
+      </div>
+      <div class="quick-btn" onclick="showPage('returns',document.querySelectorAll('#navTabs .nav-tab')[4])">
+        <span class="quick-icon">&#128229;</span><div class="quick-label">Return Book</div>
+      </div>
+    </div>
+    <div class="section-header"><div class="section-title">Recent Activity</div></div>
+    <div class="activity-list" id="activityList">
+      <div class="empty-state"><div class="empty-icon">&#128203;</div><p>No activity yet.</p></div>
+    </div>
+  </div>
+
+  <!-- BOOKS -->
+  <div class="page" id="page-books">
+    <div class="page-hero">
+      <div><h1>&#128218; Book Catalog</h1><p>Manage all books in the library.</p></div>
+      <button class="btn btn-primary" onclick="openBookModal()" style="background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.3);">+ Add Book</button>
+    </div>
+    <div class="toolbar">
+      <input type="text" class="search-input" id="bookSearch" placeholder="Search title, author, ISBN..." oninput="renderBooks()">
+      <select id="bookGenreFilter" onchange="renderBooks()">
+        <option value="">All Genres</option>
+        <option>Fiction</option><option>Non-Fiction</option><option>Science</option>
+        <option>History</option><option>Technology</option><option>Biography</option>
+        <option>Children</option><option>Reference</option><option>Other</option>
+      </select>
+      <select id="bookAvailFilter" onchange="renderBooks()">
+        <option value="">All Status</option><option value="available">Available</option><option value="issued">Issued</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ISBN</th><th>Title</th><th>Author</th><th>Genre</th><th>Copies</th><th>Available</th><th>Actions</th></tr></thead>
+        <tbody id="bookTableBody"></tbody>
+      </table>
+    </div>
+    <div id="bookEmpty" class="empty-state" style="display:none;"><div class="empty-icon">&#128216;</div><p>No books found.</p></div>
+  </div>
+
+  <!-- MEMBERS -->
+  <div class="page" id="page-members">
+    <div class="page-hero">
+      <div><h1>&#128101; Members</h1><p>Manage library members and their records.</p></div>
+      <button class="btn btn-primary" onclick="openMemberModal()" style="background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.3);">+ Add Member</button>
+    </div>
+    <div class="toolbar">
+      <input type="text" class="search-input" id="memberSearch" placeholder="Search name, email, ID..." oninput="renderMembers()">
+      <select id="memberTypeFilter" onchange="renderMembers()">
+        <option value="">All Types</option>
+        <option>Student</option><option>Faculty</option><option>Staff</option><option>Public</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Member ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Type</th><th>Active Issues</th><th>Actions</th></tr></thead>
+        <tbody id="memberTableBody"></tbody>
+      </table>
+    </div>
+    <div id="memberEmpty" class="empty-state" style="display:none;"><div class="empty-icon">&#128101;</div><p>No members found.</p></div>
+  </div>
+
+  <!-- ISSUES -->
+  <div class="page" id="page-issues">
+    <div class="page-hero">
+      <div><h1>&#128228; Issued Books</h1><p>Track all issued books and due dates.</p></div>
+      <button class="btn btn-primary" onclick="openIssueModal()" style="background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.3);">+ Issue Book</button>
+    </div>
+    <div class="toolbar">
+      <input type="text" class="search-input" id="issueSearch" placeholder="Search member, book, ID..." oninput="renderIssues()">
+      <select id="issueStatusFilter" onchange="renderIssues()">
+        <option value="">All</option><option value="active">Active</option>
+        <option value="overdue">Overdue</option><option value="returned">Returned</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Issue ID</th><th>Member</th><th>Book</th><th>Issue Date</th><th>Due Date</th><th>Status</th><th>Fine</th><th>Issued By</th><th>Action</th></tr></thead>
+        <tbody id="issueTableBody"></tbody>
+      </table>
+    </div>
+    <div id="issueEmpty" class="empty-state" style="display:none;"><div class="empty-icon">&#128228;</div><p>No issues found.</p></div>
+  </div>
+
+  <!-- RETURNS -->
+  <div class="page" id="page-returns">
+    <div class="page-hero">
+      <div><h1>&#128229; Book Returns</h1><p>Process returns and collect fines.</p></div>
+    </div>
+    <div style="max-width:560px;">
+      <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:var(--shadow);">
+        <div class="form-group">
+          <label>Search Active Issues</label>
+          <input type="text" id="returnSearch" placeholder="Type member name or book title..." oninput="renderReturnList()" style="width:100%;">
+        </div>
+        <div id="returnList"><p style="color:var(--text-muted);font-size:0.85rem;">Type to search active issues.</p></div>
+      </div>
+    </div>
+    <div class="section-header"><div class="section-title">Return History</div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Book</th><th>Member</th><th>Return Date</th><th>Fine Paid</th><th>Processed By</th></tr></thead>
+        <tbody id="returnHistoryBody"></tbody>
+      </table>
+    </div>
+    <div id="returnHistoryEmpty" class="empty-state" style="display:none;"><div class="empty-icon">&#128229;</div><p>No returns yet.</p></div>
+  </div>
+
+  <!-- USERS -->
+  <div class="page" id="page-users">
+    <div class="page-hero">
+      <div><h1>&#128101; Staff Accounts</h1><p>Admin view &mdash; manage all staff users.</p></div>
+    </div>
+    <div id="usersList"></div>
+  </div>
+</div>
+
+<!-- BOOK MODAL -->
+<div class="modal-overlay" id="bookModal">
+  <div class="modal">
+    <h2 id="bookModalTitle">Add New Book</h2>
+    <div class="form-row">
+      <div class="form-group"><label>ISBN *</label><input type="text" id="bIsbn" placeholder="978-XXXXXXXXXX"></div>
+      <div class="form-group"><label>Total Copies *</label><input type="number" id="bCopies" min="1" value="1"></div>
+    </div>
+    <div class="form-group"><label>Title *</label><input type="text" id="bTitle" placeholder="Book title"></div>
+    <div class="form-group"><label>Author *</label><input type="text" id="bAuthor" placeholder="Author name"></div>
+    <div class="form-row">
+      <div class="form-group"><label>Genre</label>
+        <select id="bGenre">
+          <option>Fiction</option><option>Non-Fiction</option><option>Science</option>
+          <option>History</option><option>Technology</option><option>Biography</option>
+          <option>Children</option><option>Reference</option><option>Other</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Year Published</label><input type="number" id="bYear" placeholder="2024" min="1000" max="2099"></div>
+    </div>
+    <div class="form-group"><label>Description</label><textarea id="bDesc" placeholder="Short description (optional)"></textarea></div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('bookModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="saveBook()">Save Book</button>
+    </div>
+  </div>
+</div>
+
+<!-- MEMBER MODAL -->
+<div class="modal-overlay" id="memberModal">
+  <div class="modal">
+    <h2 id="memberModalTitle">Add New Member</h2>
+    <div class="form-row">
+      <div class="form-group"><label>First Name *</label><input type="text" id="mFirst" placeholder="First name"></div>
+      <div class="form-group"><label>Last Name *</label><input type="text" id="mLast" placeholder="Last name"></div>
+    </div>
+    <div class="form-group"><label>Email *</label><input type="text" id="mEmail" placeholder="email@example.com"></div>
+    <div class="form-row">
+      <div class="form-group"><label>Phone</label><input type="text" id="mPhone" placeholder="+91 XXXXXXXXXX"></div>
+      <div class="form-group"><label>Member Type</label>
+        <select id="mType"><option>Student</option><option>Faculty</option><option>Staff</option><option>Public</option></select>
+      </div>
+    </div>
+    <div class="form-group"><label>Address</label><textarea id="mAddress" placeholder="Address (optional)"></textarea></div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('memberModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="saveMember()">Save Member</button>
+    </div>
+  </div>
+</div>
+
+<!-- ISSUE MODAL -->
+<div class="modal-overlay" id="issueModal">
+  <div class="modal">
+    <h2>Issue Book</h2>
+    <div class="form-group"><label>Select Member *</label>
+      <select id="iMember" style="width:100%;"><option value="">-- Choose Member --</option></select>
+    </div>
+    <div class="form-group"><label>Select Book *</label>
+      <select id="iBook" style="width:100%;"><option value="">-- Choose Available Book --</option></select>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Issue Date</label><input type="date" id="iDate" style="width:100%;"></div>
+      <div class="form-group"><label>Due Date *</label><input type="date" id="iDue" style="width:100%;"></div>
+    </div>
+    <div class="form-group"><label>Fine per day (Rs.)</label><input type="number" id="iFine" value="5" min="0" style="width:100%;"></div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('issueModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="saveIssue()">Issue Book</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- ================================================================
+     MAIN SCRIPT
+================================================================ -->
+<script>
+// ============================================================
+// SETTINGS
+// ============================================================
+var ADMIN_SECRET = "SmartLib2024!";   // Change this to your own secret key
+var DEFAULT_FINE = 5;                  // Rs. per overdue day
+var DEFAULT_DAYS = 14;                 // Default loan period in days
+// ============================================================
+
+var LMS = { books:[], members:[], issues:[], activity:[], users:[], currentUser:null };
+var _editBookId = null, _editMemberId = null, _unsub = [], _isDemo = false;
+var _demo = {
+  books:    JSON.parse(localStorage.getItem('sl_books')    || '[]'),
+  members:  JSON.parse(localStorage.getItem('sl_members')  || '[]'),
+  issues:   JSON.parse(localStorage.getItem('sl_issues')   || '[]'),
+  activity: JSON.parse(localStorage.getItem('sl_activity') || '[]')
+};
+function _saveDemo(){
+  localStorage.setItem('sl_books',    JSON.stringify(_demo.books));
+  localStorage.setItem('sl_members',  JSON.stringify(_demo.members));
+  localStorage.setItem('sl_issues',   JSON.stringify(_demo.issues));
+  localStorage.setItem('sl_activity', JSON.stringify(_demo.activity));
+}
+function _uid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,5); }
+function _today(){ return new Date().toISOString().split('T')[0]; }
+function _rs(n){ return 'Rs.'+n; }
+
+// Dashboard date
+(function(){
+  var d=new Date();
+  var el=document.getElementById('dashDate');
+  if(el) el.innerHTML=d.toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+})();
+
+// TOAST
+function showToast(msg,type){ var t=document.getElementById('toast'); t.textContent=msg; t.className='toast show '+(type||''); setTimeout(function(){t.className='toast';},3200); }
+
+// MODAL
+function openModal(id){ document.getElementById(id).classList.add('open'); }
+function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+document.querySelectorAll('.modal-overlay').forEach(function(m){ m.addEventListener('click',function(e){ if(e.target===m) m.classList.remove('open'); }); });
+
+// NAV
+function toggleMenu(){ document.getElementById('mobileMenu').classList.toggle('open'); }
+function switchAuthTab(tab){
+  document.getElementById('tabLoginBtn').classList.toggle('active',tab==='login');
+  document.getElementById('tabRegBtn').classList.toggle('active',tab==='register');
+  document.getElementById('loginForm').classList.toggle('active',tab==='login');
+  document.getElementById('registerForm').classList.toggle('active',tab==='register');
+  document.getElementById('loginError').style.display='none';
+  document.getElementById('registerError').style.display='none';
+}
+function showPage(name,tabEl){
+  document.querySelectorAll('.page').forEach(function(p){ p.classList.remove('active'); });
+  document.querySelectorAll('.nav-tab').forEach(function(t){ t.classList.remove('active'); });
+  var pg=document.getElementById('page-'+name); if(pg) pg.classList.add('active');
+  if(tabEl) tabEl.classList.add('active');
+}
+function setNavUser(user){
+  var name=((user.firstName||'')+(user.lastName?' '+user.lastName:'')).trim()||user.email||'User';
+  document.getElementById('navUserName').textContent=name;
+  document.getElementById('navAvatar').textContent=(((user.firstName||'?')[0])+((user.lastName||'')[0]||'')).toUpperCase();
+  if(user.role==='admin'){ document.getElementById('usersTabBtn').style.display=''; document.getElementById('usersTabMobile').style.display=''; }
+}
+
+// STATS
+function renderStats(){
+  var active=LMS.issues.filter(function(i){return i.status!=='returned';});
+  var overdue=active.filter(function(i){return i.dueDate<_today();});
+  var avail=LMS.books.reduce(function(s,b){return s+b.available;},0);
+  var fines=LMS.issues.filter(function(i){return i.status==='returned';}).reduce(function(s,i){return s+(i.finePaid||0);},0);
+  document.getElementById('statsGrid').innerHTML=
+    '<div class="stat-card"><div class="stat-icon">&#128218;</div><div class="stat-val">'+LMS.books.length+'</div><div class="stat-lbl">Total Books</div></div>'+
+    '<div class="stat-card"><div class="stat-icon">&#128101;</div><div class="stat-val">'+LMS.members.length+'</div><div class="stat-lbl">Members</div></div>'+
+    '<div class="stat-card"><div class="stat-icon">&#128228;</div><div class="stat-val">'+active.length+'</div><div class="stat-lbl">Active Issues</div></div>'+
+    '<div class="stat-card"><div class="stat-icon">&#9888;&#65039;</div><div class="stat-val" style="color:var(--danger);">'+overdue.length+'</div><div class="stat-lbl">Overdue</div></div>'+
+    '<div class="stat-card"><div class="stat-icon">&#9989;</div><div class="stat-val">'+avail+'</div><div class="stat-lbl">Available Copies</div></div>'+
+    '<div class="stat-card"><div class="stat-icon">&#128176;</div><div class="stat-val">'+_rs(fines)+'</div><div class="stat-lbl">Fines Collected</div></div>';
+}
+function renderActivity(){
+  var el=document.getElementById('activityList'); var list=LMS.activity.slice(0,15);
+  if(!list.length){el.innerHTML='<div class="empty-state"><div class="empty-icon">&#128203;</div><p>No activity yet.</p></div>';return;}
+  el.innerHTML=list.map(function(a){
+    return '<div class="activity-item"><div class="activity-dot" style="background:'+a.color+';"></div>'+
+      '<div style="flex:1;">'+a.text+' <span style="font-size:0.75rem;color:var(--text-muted);">&mdash; '+(a.by||'')+'</span></div>'+
+      '<div style="color:var(--text-muted);font-size:0.78rem;white-space:nowrap;">'+a.time+'</div></div>';
+  }).join('');
+}
+function _addActivity(text,color,by){
+  var item={id:_uid(),text:text,color:color||'#15803d',
+    by:by||(LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email))||'System',
+    time:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})};
+  _demo.activity.unshift(item); if(_demo.activity.length>30)_demo.activity.pop();
+  LMS.activity=_demo.activity; _saveDemo(); renderActivity();
+}
+
+// BOOKS
+function openBookModal(id){
+  _editBookId=id||null; var b=id?LMS.books.find(function(x){return x.id===id;}):null;
+  document.getElementById('bookModalTitle').textContent=id?'Edit Book':'Add New Book';
+  document.getElementById('bIsbn').value=b?(b.isbn||''):'';
+  document.getElementById('bTitle').value=b?(b.title||''):'';
+  document.getElementById('bAuthor').value=b?(b.author||''):'';
+  document.getElementById('bGenre').value=b?(b.genre||'Fiction'):'Fiction';
+  document.getElementById('bYear').value=b?(b.year||''):'';
+  document.getElementById('bCopies').value=b?(b.copies||1):1;
+  document.getElementById('bDesc').value=b?(b.desc||''):'';
+  openModal('bookModal');
+}
+async function saveBook(){
+  var isbn=document.getElementById('bIsbn').value.trim(),title=document.getElementById('bTitle').value.trim(),
+      author=document.getElementById('bAuthor').value.trim(),copies=parseInt(document.getElementById('bCopies').value)||1,
+      genre=document.getElementById('bGenre').value,year=document.getElementById('bYear').value,
+      desc=document.getElementById('bDesc').value;
+  if(!isbn||!title||!author){showToast('Please fill ISBN, Title and Author.','error');return;}
+  if(!_editBookId&&LMS.books.find(function(b){return b.isbn===isbn;})){showToast('ISBN already exists.','error');return;}
+  var by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  if(_editBookId){
+    var bk=LMS.books.find(function(x){return x.id===_editBookId;}),diff=copies-bk.copies;
+    var upd={isbn:isbn,title:title,author:author,genre:genre,year:year,copies:copies,available:Math.max(0,bk.available+diff),desc:desc};
+    if(_isDemo){var i=_demo.books.findIndex(function(x){return x.id===_editBookId;});if(i>=0)_demo.books[i]=Object.assign({},_demo.books[i],upd);LMS.books=_demo.books;_saveDemo();}
+    else if(window._fbUpdate)await window._fbUpdate('books',_editBookId,upd);
+    _addActivity('Book updated: "'+title+'"','#5b21b6',by); showToast('Book updated!','success');
+  } else {
+    var data={isbn:isbn,title:title,author:author,genre:genre,year:year,copies:copies,available:copies,desc:desc};
+    if(_isDemo){_demo.books.unshift(Object.assign({id:_uid()},data));LMS.books=_demo.books;_saveDemo();}
+    else if(window._fbAdd)await window._fbAdd('books',data);
+    _addActivity('New book: "'+title+'" by '+author,'#15803d',by); showToast('Book added!','success');
+  }
+  closeModal('bookModal'); renderBooks(); renderStats();
+}
+async function deleteBook(id){
+  if(!confirm('Delete this book?'))return;
+  var b=LMS.books.find(function(x){return x.id===id;}),by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  if(_isDemo){_demo.books=_demo.books.filter(function(x){return x.id!==id;});LMS.books=_demo.books;_saveDemo();}
+  else if(window._fbDelete)await window._fbDelete('books',id);
+  _addActivity('Book removed: "'+b.title+'"','#b91c1c',by); showToast('Book deleted.','error');
+  renderBooks(); renderStats();
+}
+function renderBooks(){
+  var q=(document.getElementById('bookSearch').value||'').toLowerCase(),
+      genre=document.getElementById('bookGenreFilter').value,
+      avail=document.getElementById('bookAvailFilter').value;
+  var list=LMS.books.filter(function(b){
+    return (b.title.toLowerCase().includes(q)||b.author.toLowerCase().includes(q)||(b.isbn||'').toLowerCase().includes(q))
+      &&(!genre||b.genre===genre)&&(!avail||(avail==='available'?b.available>0:b.available===0));
+  });
+  document.getElementById('bookEmpty').style.display=list.length?'none':'block';
+  document.getElementById('bookTableBody').innerHTML=list.map(function(b){
+    return '<tr><td><code style="font-size:0.76rem;background:#f3e8ff;padding:2px 7px;border-radius:5px;color:#5b21b6;">'+b.isbn+'</code></td>'+
+      '<td><strong>'+b.title+'</strong>'+(b.desc?'<div style="font-size:0.74rem;color:var(--text-muted);margin-top:1px;">'+b.desc.substring(0,55)+(b.desc.length>55?'...':'')+'</div>':'')+'</td>'+
+      '<td>'+b.author+'</td><td><span class="badge badge-info">'+b.genre+'</span></td><td>'+b.copies+'</td>'+
+      '<td><span class="badge '+(b.available>0?'badge-success':'badge-danger')+'">'+(b.available>0?b.available+' Available':'Unavailable')+'</span></td>'+
+      '<td><button class="btn btn-sm btn-outline" onclick="openBookModal(\''+b.id+'\')">Edit</button> '+
+      '<button class="btn btn-sm btn-danger" onclick="deleteBook(\''+b.id+'\')">Delete</button></td></tr>';
+  }).join('');
+}
+
+// MEMBERS
+function openMemberModal(id){
+  _editMemberId=id||null; var m=id?LMS.members.find(function(x){return x.id===id;}):null;
+  document.getElementById('memberModalTitle').textContent=id?'Edit Member':'Add New Member';
+  document.getElementById('mFirst').value=m?(m.firstName||''):'';
+  document.getElementById('mLast').value=m?(m.lastName||''):'';
+  document.getElementById('mEmail').value=m?(m.email||''):'';
+  document.getElementById('mPhone').value=m?(m.phone||''):'';
+  document.getElementById('mType').value=m?(m.type||'Student'):'Student';
+  document.getElementById('mAddress').value=m?(m.address||''):'';
+  openModal('memberModal');
+}
+async function saveMember(){
+  var firstName=document.getElementById('mFirst').value.trim(),lastName=document.getElementById('mLast').value.trim(),
+      email=document.getElementById('mEmail').value.trim(),phone=document.getElementById('mPhone').value.trim(),
+      type=document.getElementById('mType').value,address=document.getElementById('mAddress').value.trim();
+  if(!firstName||!lastName||!email){showToast('Please fill First Name, Last Name and Email.','error');return;}
+  var by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  if(_editMemberId){
+    var upd={firstName:firstName,lastName:lastName,email:email,phone:phone,type:type,address:address};
+    if(_isDemo){var i=_demo.members.findIndex(function(x){return x.id===_editMemberId;});if(i>=0)_demo.members[i]=Object.assign({},_demo.members[i],upd);LMS.members=_demo.members;_saveDemo();}
+    else if(window._fbUpdate)await window._fbUpdate('members',_editMemberId,upd);
+    _addActivity('Member updated: '+firstName+' '+lastName,'#5b21b6',by); showToast('Member updated!','success');
+  } else {
+    var memberId='SML'+String(LMS.members.length+1).padStart(4,'0');
+    var data={memberId:memberId,firstName:firstName,lastName:lastName,email:email,phone:phone,type:type,address:address,joined:_today()};
+    if(_isDemo){_demo.members.push(Object.assign({id:_uid()},data));LMS.members=_demo.members;_saveDemo();}
+    else if(window._fbAdd)await window._fbAdd('members',data);
+    _addActivity('New member: '+firstName+' '+lastName+' ('+memberId+')','#15803d',by); showToast('Member added!','success');
+  }
+  closeModal('memberModal'); renderMembers(); renderStats();
+}
+async function deleteMember(id){
+  var active=LMS.issues.filter(function(i){return i.memberId===id&&i.status!=='returned';});
+  if(active.length){showToast('Cannot delete: member has '+active.length+' active issue(s).','error');return;}
+  if(!confirm('Delete this member?'))return;
+  var m=LMS.members.find(function(x){return x.id===id;}),by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  if(_isDemo){_demo.members=_demo.members.filter(function(x){return x.id!==id;});LMS.members=_demo.members;_saveDemo();}
+  else if(window._fbDelete)await window._fbDelete('members',id);
+  _addActivity('Member removed: '+m.firstName+' '+m.lastName,'#b91c1c',by); showToast('Member deleted.','error');
+  renderMembers(); renderStats();
+}
+function renderMembers(){
+  var q=(document.getElementById('memberSearch').value||'').toLowerCase(),type=document.getElementById('memberTypeFilter').value;
+  var list=LMS.members.filter(function(m){
+    var name=(m.firstName+' '+m.lastName).toLowerCase();
+    return (name.includes(q)||m.email.toLowerCase().includes(q)||(m.memberId||'').toLowerCase().includes(q))&&(!type||m.type===type);
+  });
+  document.getElementById('memberEmpty').style.display=list.length?'none':'block';
+  document.getElementById('memberTableBody').innerHTML=list.map(function(m){
+    var active=LMS.issues.filter(function(i){return i.memberId===m.id&&i.status!=='returned';}).length;
+    return '<tr><td><code style="font-size:0.76rem;background:#f3e8ff;padding:2px 7px;border-radius:5px;color:#5b21b6;">'+m.memberId+'</code></td>'+
+      '<td><strong>'+m.firstName+' '+m.lastName+'</strong></td><td>'+m.email+'</td><td>'+(m.phone||'&mdash;')+'</td>'+
+      '<td><span class="badge badge-info">'+m.type+'</span></td>'+
+      '<td><span class="badge '+(active>0?'badge-warning':'badge-success')+'">'+active+' book'+(active!==1?'s':'')+'</span></td>'+
+      '<td><button class="btn btn-sm btn-outline" onclick="openMemberModal(\''+m.id+'\')">Edit</button> '+
+      '<button class="btn btn-sm btn-danger" onclick="deleteMember(\''+m.id+'\')">Delete</button></td></tr>';
+  }).join('');
+}
+
+// ISSUES
+function openIssueModal(){
+  document.getElementById('iDate').value=_today();
+  var due=new Date();due.setDate(due.getDate()+DEFAULT_DAYS);
+  document.getElementById('iDue').value=due.toISOString().split('T')[0];
+  document.getElementById('iFine').value=DEFAULT_FINE;
+  var ms=document.getElementById('iMember');
+  ms.innerHTML='<option value="">-- Choose Member --</option>'+LMS.members.map(function(m){return '<option value="'+m.id+'">'+m.memberId+' &mdash; '+m.firstName+' '+m.lastName+'</option>';}).join('');
+  var avail=LMS.books.filter(function(b){return b.available>0;});
+  document.getElementById('iBook').innerHTML='<option value="">-- Choose Available Book --</option>'+avail.map(function(b){return '<option value="'+b.id+'">'+b.title+' ('+b.available+' left)</option>';}).join('');
+  openModal('issueModal');
+}
+async function saveIssue(){
+  var memberId=document.getElementById('iMember').value,bookId=document.getElementById('iBook').value,
+      issueDate=document.getElementById('iDate').value,dueDate=document.getElementById('iDue').value,
+      finePerDay=parseFloat(document.getElementById('iFine').value)||DEFAULT_FINE;
+  if(!memberId||!bookId||!dueDate){showToast('Please select Member, Book and Due Date.','error');return;}
+  if(dueDate<=issueDate){showToast('Due date must be after issue date.','error');return;}
+  var m=LMS.members.find(function(x){return x.id===memberId;}),b=LMS.books.find(function(x){return x.id===bookId;});
+  var by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  var issueId='ISS'+String(LMS.issues.length+1).padStart(4,'0');
+  var data={issueId:issueId,memberId:memberId,bookId:bookId,memberName:m.firstName+' '+m.lastName,
+    bookTitle:b.title,issueDate:issueDate,dueDate:dueDate,finePerDay:finePerDay,status:'active',finePaid:0,issuedBy:by};
+  if(_isDemo){
+    var bidx=_demo.books.findIndex(function(x){return x.id===bookId;});if(bidx>=0)_demo.books[bidx].available--;
+    _demo.issues.unshift(Object.assign({id:_uid()},data));LMS.books=_demo.books;LMS.issues=_demo.issues;_saveDemo();
+  } else {
+    if(window._fbUpdate)await window._fbUpdate('books',bookId,{available:b.available-1});
+    if(window._fbAdd)await window._fbAdd('issues',data);
+  }
+  _addActivity('Issued: "'+b.title+'" to '+m.firstName+' '+m.lastName,'#92400e',by);
+  showToast('Book issued!','success');closeModal('issueModal');renderIssues();renderStats();
+}
+function _calcFine(i){
+  if(i.status==='returned')return i.finePaid||0;
+  if(i.dueDate>=_today())return 0;
+  return Math.floor((new Date(_today())-new Date(i.dueDate))/86400000)*(i.finePerDay||DEFAULT_FINE);
+}
+function renderIssues(){
+  var q=(document.getElementById('issueSearch').value||'').toLowerCase(),sf=document.getElementById('issueStatusFilter').value;
+  var list=LMS.issues.filter(function(i){
+    var m=(i.memberName||'').toLowerCase().includes(q)||(i.bookTitle||'').toLowerCase().includes(q)||(i.issueId||'').toLowerCase().includes(q);
+    var st=i.status;if(i.status==='active'&&i.dueDate<_today())st='overdue';
+    var ok=!sf||(sf==='active'&&i.status==='active'&&i.dueDate>=_today())||(sf==='overdue'&&i.status==='active'&&i.dueDate<_today())||(sf==='returned'&&i.status==='returned');
+    return m&&ok;
+  });
+  document.getElementById('issueEmpty').style.display=list.length?'none':'block';
+  document.getElementById('issueTableBody').innerHTML=list.map(function(i){
+    var st=i.status,badge='badge-warning';
+    if(i.status==='active'&&i.dueDate<_today()){st='overdue';badge='badge-danger';}
+    else if(i.status==='returned'){badge='badge-success';}
+    var fine=_calcFine(i);
+    return '<tr class="'+(st==='overdue'?'overdue-row':'')+'">'+
+      '<td><code style="font-size:0.74rem;background:#f3e8ff;padding:2px 5px;border-radius:5px;color:#5b21b6;">'+i.issueId+'</code></td>'+
+      '<td>'+i.memberName+'</td><td>'+i.bookTitle+'</td><td>'+i.issueDate+'</td><td>'+i.dueDate+'</td>'+
+      '<td><span class="badge '+badge+'">'+st.charAt(0).toUpperCase()+st.slice(1)+'</span></td>'+
+      '<td>'+(fine>0?'<span style="color:var(--danger);font-weight:700;">'+_rs(fine)+'</span>':'&mdash;')+'</td>'+
+      '<td><span style="font-size:0.76rem;color:var(--text-muted);">'+(i.issuedBy||'&mdash;')+'</span></td>'+
+      '<td>'+(i.status!=='returned'?'<button class="btn btn-sm btn-success" onclick="quickReturn(\''+i.id+'\')">Return</button>':'<span style="color:var(--success);font-weight:600;font-size:0.82rem;">&#10003; Done</span>')+'</td></tr>';
+  }).join('');
+}
+async function quickReturn(id){
+  var i=LMS.issues.find(function(x){return x.id===id;});
+  if(!i||i.status==='returned')return;
+  var fine=_calcFine(i);
+  if(!confirm(fine>0?'Collect fine of '+_rs(fine)+' from '+i.memberName+'.\nConfirm return?':'Confirm return of "'+i.bookTitle+'"?'))return;
+  var by=LMS.currentUser&&(LMS.currentUser.firstName||LMS.currentUser.email)||'System';
+  var upd={status:'returned',returnDate:_today(),finePaid:fine,returnedBy:by};
+  if(_isDemo){
+    var iidx=_demo.issues.findIndex(function(x){return x.id===id;});if(iidx>=0)_demo.issues[iidx]=Object.assign({},_demo.issues[iidx],upd);
+    var bidx=_demo.books.findIndex(function(x){return x.id===i.bookId;});if(bidx>=0)_demo.books[bidx].available++;
+    LMS.issues=_demo.issues;LMS.books=_demo.books;_saveDemo();
+  } else {
+    if(window._fbUpdate){
+      await window._fbUpdate('issues',id,upd);
+      var bk=LMS.books.find(function(x){return x.id===i.bookId;});
+      if(bk)await window._fbUpdate('books',bk.id,{available:bk.available+1});
+    }
+  }
+  _addActivity('Returned: "'+i.bookTitle+'" by '+i.memberName+(fine>0?' | Fine: '+_rs(fine):''),'#15803d',by);
+  showToast('Book returned!','success');renderIssues();renderReturnHistory();renderStats();
+}
+function renderReturnList(){
+  var el=document.getElementById('returnList');if(!el)return;
+  var q=(document.getElementById('returnSearch').value||'').toLowerCase();
+  if(!q){el.innerHTML='<p style="color:var(--text-muted);font-size:0.85rem;">Type to search active issues.</p>';return;}
+  var filtered=LMS.issues.filter(function(i){return i.status!=='returned';}).filter(function(i){return (i.memberName||'').toLowerCase().includes(q)||(i.bookTitle||'').toLowerCase().includes(q);});
+  if(!filtered.length){el.innerHTML='<p style="color:var(--text-muted);font-size:0.85rem;margin-top:8px;">No active issues match.</p>';return;}
+  el.innerHTML=filtered.map(function(i){
+    var fine=_calcFine(i),od=i.dueDate<_today();
+    return '<div class="return-card" style="'+(od?'background:#fff7f7;border-color:#fca5a5;':'')+'">'+
+      '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">'+
+      '<div><div style="font-weight:600;font-size:0.9rem;">'+i.bookTitle+'</div>'+
+      '<div style="color:var(--text-muted);font-size:0.81rem;margin-top:2px;">'+i.memberName+' &bull; Due: '+i.dueDate+(od?' <span style="color:var(--danger);font-weight:700;">OVERDUE</span>':'')+'</div>'+
+      (fine>0?'<div style="color:var(--danger);font-size:0.82rem;font-weight:700;margin-top:3px;">Fine: '+_rs(fine)+'</div>':'')+
+      '</div><button class="btn btn-sm btn-success" onclick="quickReturn(\''+i.id+'\')">Process Return</button></div></div>';
+  }).join('');
+}
+function renderReturnHistory(){
+  var returned=LMS.issues.filter(function(i){return i.status==='returned';}).slice().reverse();
+  document.getElementById('returnHistoryEmpty').style.display=returned.length?'none':'block';
+  document.getElementById('returnHistoryBody').innerHTML=returned.map(function(i){
+    return '<tr><td>'+i.bookTitle+'</td><td>'+i.memberName+'</td><td>'+(i.returnDate||'&mdash;')+'</td>'+
+      '<td>'+(i.finePaid>0?'<span style="color:var(--success);font-weight:700;">'+_rs(i.finePaid)+'</span>':'&mdash;')+'</td>'+
+      '<td><span style="font-size:0.77rem;color:var(--text-muted);">'+(i.returnedBy||'&mdash;')+'</span></td></tr>';
+  }).join('');
+}
+function renderUsers(){
+  var el=document.getElementById('usersList'),users=LMS.users||[];
+  if(!users.length){el.innerHTML='<div class="empty-state"><div class="empty-icon">&#128101;</div><p>No staff accounts found.</p></div>';return;}
+  el.innerHTML=users.map(function(u){
+    var role=u.role||'staff';
+    return '<div class="user-card">'+
+      '<div style="display:flex;align-items:center;gap:12px;">'+
+      '<div class="u-avatar">'+((u.firstName||'?')[0]+((u.lastName||'')[0]||'')).toUpperCase()+'</div>'+
+      '<div><div style="font-weight:600;">'+u.firstName+' '+(u.lastName||'')+'</div>'+
+      '<div style="font-size:0.8rem;color:var(--text-muted);">'+u.email+'</div></div></div>'+
+      '<span class="badge badge-'+role+'">'+role.charAt(0).toUpperCase()+role.slice(1)+'</span></div>';
+  }).join('');
+}
+
+// SAMPLE DATA
+function _loadSampleData(){
+  _demo.books=[
+    {id:_uid(),isbn:'978-0-14-028329-7',title:'Of Mice and Men',author:'John Steinbeck',genre:'Fiction',year:'1937',copies:4,available:3,desc:'A timeless classic about friendship.'},
+    {id:_uid(),isbn:'978-0-06-112008-4',title:'To Kill a Mockingbird',author:'Harper Lee',genre:'Fiction',year:'1960',copies:3,available:2,desc:'A story about justice and humanity.'},
+    {id:_uid(),isbn:'978-0-7432-7356-5',title:'A Brief History of Time',author:'Stephen Hawking',genre:'Science',year:'1988',copies:2,available:2,desc:'Cosmology made accessible.'},
+    {id:_uid(),isbn:'978-0-452-28423-4',title:'1984',author:'George Orwell',genre:'Fiction',year:'1949',copies:5,available:4,desc:'A chilling vision of a totalitarian future.'},
+    {id:_uid(),isbn:'978-0-670-81302-3',title:'Sapiens',author:'Yuval Noah Harari',genre:'History',year:'2011',copies:3,available:3,desc:'A brief history of humankind.'},
+  ];
+  _demo.members=[
+    {id:_uid(),memberId:'SML0001',firstName:'Arjun',lastName:'Reddy',email:'arjun.r@example.com',phone:'+91 9876543210',type:'Student',address:'Guntur, AP',joined:_today()},
+    {id:_uid(),memberId:'SML0002',firstName:'Priya',lastName:'Sharma',email:'priya.s@example.com',phone:'+91 9123456789',type:'Faculty',address:'Vijayawada, AP',joined:_today()},
+  ];
+  _saveDemo();
+}
+
+// AUTH STUBS (overridden by Firebase module)
+function doLogin(){if(window._fbDoLogin)window._fbDoLogin();}
+function doRegister(){if(window._fbDoRegister)window._fbDoRegister();}
+function doLogout(){if(window._fbDoLogout)window._fbDoLogout();}
+</script>
+
+<!-- ================================================================
+     FIREBASE MODULE
+================================================================ -->
+<script type="module">
+// ============================================================
+//  PASTE YOUR FIREBASE CONFIG HERE
+//  console.firebase.google.com -> Project Settings -> Web App
+// ============================================================
+const FIREBASE_CONFIG = {
+  apiKey:            "YOUR_API_KEY",
+  authDomain:        "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId:         "YOUR_PROJECT_ID",
+  storageBucket:     "YOUR_PROJECT_ID.appspot.com",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId:             "YOUR_APP_ID"
+};
+// ============================================================
+
+import { initializeApp }
+  from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged, sendEmailVerification }
+  from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import { getFirestore, collection, doc, addDoc, setDoc, getDoc,
+         updateDoc, deleteDoc, onSnapshot, query, orderBy, serverTimestamp }
+  from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+const isDemo = FIREBASE_CONFIG.apiKey === "YOUR_API_KEY";
+window._isDemo = isDemo;
+let auth, db;
+if(!isDemo){ const app=initializeApp(FIREBASE_CONFIG); auth=getAuth(app); db=getFirestore(app); }
+
+window._fbAdd    = async(col,data)=>(await addDoc(collection(db,col),{...data,createdAt:serverTimestamp()})).id;
+window._fbUpdate = async(col,id,data)=>updateDoc(doc(db,col,id),data);
+window._fbDelete = async(col,id)=>deleteDoc(doc(db,col,id));
+
+window._fbDoLogin = async function(){
+  const email=document.getElementById('loginEmail').value.trim(),pass=document.getElementById('loginPassword').value;
+  const err=document.getElementById('loginError'); err.style.display='none';
+  if(!email||!pass){err.textContent='Please enter email and password.';err.style.display='block';return;}
+  if(isDemo){window.LMS.currentUser={email,firstName:'Demo',lastName:'User',role:'admin'};_showApp(true);return;}
+  try{
+    const cred = await signInWithEmailAndPassword(auth,email,pass);
+    if(!cred.user.emailVerified){
+      // Send verification email again if not verified
+      await sendEmailVerification(cred.user);
+      await signOut(auth);
+      err.innerHTML = '&#9993; Your email is <strong>not verified</strong>.<br>A verification link has been sent to <strong>'+email+'</strong>.<br>Please check your inbox (and spam folder), click the link, then sign in again.';
+      err.style.display='block';
+      return;
+    }
+  }
+  catch(e){ err.textContent=(e.code==='auth/invalid-credential'||e.code==='auth/wrong-password'||e.code==='auth/user-not-found')?'Invalid email or password. Please try again.':e.message; err.style.display='block'; }
+};
+
+window._fbDoRegister = async function(){
+  const first=document.getElementById('regFirst').value.trim(),last=document.getElementById('regLast').value.trim(),
+        email=document.getElementById('regEmail').value.trim(),pass=document.getElementById('regPassword').value,
+        role=document.getElementById('regRole').value,secret=document.getElementById('regSecret').value;
+  const err=document.getElementById('registerError'); err.style.display='none';
+  if(!first||!last||!email||!pass){err.textContent='Please fill all required fields.';err.style.display='block';return;}
+  if(secret!==window.ADMIN_SECRET){err.textContent='Incorrect Admin Secret Key. Ask your Admin.';err.style.display='block';return;}
+  if(pass.length<6){err.textContent='Password must be at least 6 characters.';err.style.display='block';return;}
+  if(isDemo){showToast('Demo mode: Connect Firebase to create real accounts.','');switchAuthTab('login');return;}
+  try{
+    const cred=await createUserWithEmailAndPassword(auth,email,pass);
+    await setDoc(doc(db,'users',cred.user.uid),{firstName:first,lastName:last,email,role,createdAt:serverTimestamp()});
+    // Send verification email
+    await sendEmailVerification(cred.user);
+    await signOut(auth);
+    showToast('Account created! Verification email sent. Please check your inbox.','success');
+    // Show success message on login form
+    switchAuthTab('login');
+    const loginErr = document.getElementById('loginError');
+    loginErr.style.background='#dcfce7';
+    loginErr.style.color='#15803d';
+    loginErr.style.borderColor='#86efac';
+    loginErr.innerHTML = '&#9989; Account created! A verification email was sent to <strong>'+email+'</strong>.<br>Please click the link in your email, then sign in here.';
+    loginErr.style.display='block';
+  }catch(e){
+    err.textContent=e.code==='auth/email-already-in-use'?'This email is already registered.':e.message;
+    err.style.display='block';
+  }
+};
+
+window._fbDoLogout = async function(){
+  window._unsub.forEach(u=>u()); window._unsub=[];
+  if(!isDemo){try{await signOut(auth);}catch(e){}}
+  document.getElementById('mainApp').style.display='none';
+  document.getElementById('authScreen').style.display='flex';
+  window.LMS={books:[],members:[],issues:[],activity:[],users:[],currentUser:null};
+};
+
+function _showApp(demo){
+  document.getElementById('authScreen').style.display='none';
+  document.getElementById('mainApp').style.display='block';
+  if(demo){
+    document.getElementById('setupBanner').style.display='block';
+    if(!window._demo.books.length) window._loadSampleData();
+    window.LMS.books=window._demo.books; window.LMS.members=window._demo.members;
+    window.LMS.issues=window._demo.issues; window.LMS.activity=window._demo.activity;
+    setNavUser(window.LMS.currentUser);
+    renderBooks();renderMembers();renderIssues();renderReturnHistory();renderStats();renderActivity();
+  } else { _attachListeners(); }
+}
+
+function _attachListeners(){
+  const uid=auth.currentUser.uid;
+  getDoc(doc(db,'users',uid)).then(snap=>{
+    const u=snap.exists()?snap.data():{email:auth.currentUser.email,role:'staff',firstName:'User',lastName:''};
+    window.LMS.currentUser={...u,uid}; setNavUser(window.LMS.currentUser); renderStats(); renderActivity();
+  });
+  const u1=onSnapshot(query(collection(db,'books'),orderBy('title')),s=>{window.LMS.books=s.docs.map(d=>({id:d.id,...d.data()}));renderBooks();renderStats();});
+  const u2=onSnapshot(query(collection(db,'members'),orderBy('firstName')),s=>{window.LMS.members=s.docs.map(d=>({id:d.id,...d.data()}));renderMembers();renderStats();});
+  const u3=onSnapshot(query(collection(db,'issues'),orderBy('createdAt','desc')),s=>{window.LMS.issues=s.docs.map(d=>({id:d.id,...d.data()}));renderIssues();renderReturnHistory();renderStats();});
+  const u4=onSnapshot(query(collection(db,'activity'),orderBy('createdAt','desc')),s=>{window.LMS.activity=s.docs.map(d=>({id:d.id,...d.data()}));renderActivity();});
+  const u5=onSnapshot(collection(db,'users'),s=>{window.LMS.users=s.docs.map(d=>({id:d.id,...d.data()}));renderUsers();});
+  window._unsub=[u1,u2,u3,u4,u5];
+}
+
+if(isDemo){
+  document.getElementById('loadingScreen').style.display='none';
+  document.getElementById('authScreen').style.display='flex';
+} else {
+  onAuthStateChanged(auth,user=>{
+    document.getElementById('loadingScreen').style.display='none';
+    if(user && user.emailVerified){ _showApp(false); }
+    else { document.getElementById('authScreen').style.display='flex'; }
+  });
+}
+</script>
+</body>
+</html>
